@@ -31,13 +31,6 @@ class Config:
             chat_id=-1002967593081,
             is_private=True,
         ),
-        Channel(
-            key="ch2",
-            title="Вступить в канал #2",
-            url="https://t.me/TESTROBUXXXX",
-            chat_id=-1003225529736,
-            is_private=False,
-        ),
         # Channel(key="ch2", title="Вступить в канал #2", url="https://t.me/+xxxxx", chat_id=-100..., is_private=True),
     ]
 
